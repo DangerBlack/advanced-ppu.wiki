@@ -9,7 +9,9 @@ Nasce da una brillante idea di _Nicola Corti_ successivamente ampliata e rivista
 * Visione Elenco Scout
 * Aggiungere nuovo scout
 * Aggiungere specialità a uno scout
+* Aggiungere impegni ad una specialità
 * Aggiungere Brevetti a uno scout
+* Aggiungere impegni ad un brevetto
 * Visione Tappe del Sentiero
 * Aggiungere Impegni ad una Tappa 
 * Aggiungere un commento ad uno scout 
