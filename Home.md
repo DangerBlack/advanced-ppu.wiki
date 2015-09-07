@@ -2,8 +2,16 @@ Advanced PPU è un software distribuito con licenza GPLv3 per la gestione inform
 
 È u programma pensato da scout progettato per scout! 
 
-Nasce da una brillante idea di Nicola Corti successivamente ampliata e rivista da Daniele Baschieri, il progetto iniziale è poi stato ampliamente modificato diventado questo nuovo progetto A-ppu.
+Nasce da una brillante idea di _Nicola Corti_ successivamente ampliata e rivista da _Daniele Baschieri_, il progetto iniziale è poi stato fortemente modificato diventando questo nuovo progetto A-ppu.
 
 ## Funzionalità
+
+* Visione Elenco Scout
+* Aggiungere nuovo scout
+* Aggiungere specialità a uno scout
+* Aggiungere Brevetti a uno scout
+* Visione Tappe del Sentiero
+* Aggiungere Impegni ad una Tappa 
+* Aggiungere un commento ad uno scout 
 
 ...
