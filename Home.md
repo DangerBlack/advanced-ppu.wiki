@@ -10,8 +10,18 @@ Nasce da una brillante idea di _Nicola Corti_ successivamente ampliata e rivista
 * Aggiungere nuovo scout
 * Aggiungere specialità a uno scout
 * Aggiungere impegni ad una specialità
-* Aggiungere Brevetti a uno scout
+* Rimuovere un impegno ad una specialita
+* Rimuovere una specialita
+* Modificare Maestro e data di una specialita
+* Confermare una speecialita
+* Aggiungere note ad una specialita
+* Aggiungere brevetti a uno scout
 * Aggiungere impegni ad un brevetto
+* Rimuovere un impegno ad un brevetto
+* Rimuovere un brevetto
+* Modificare Maestro e data di un brevetto
+* Confermare un brevetto
+* Aggiungere note ad un brevetto
 * Visione Tappe del Sentiero
 * Aggiungere Impegni ad una Tappa 
 * Aggiungere un commento ad uno scout 
