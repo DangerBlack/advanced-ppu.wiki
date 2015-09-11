@@ -1,5 +1,12 @@
 # Configurazione Iniziale
 
+###Configurazione di sistema
+
+Assicurarsi di avere apache e php5 installati e correttamente configurati sulla macchina.
+
+Assicurarsi di avere phpmyadmin installato e con supporto ai database mysql, è possibile far funzionare il servizio con un database sqlite cambiando leggermente il file query.php
+
+
 ### Creazione database
 Per prima cosa creare una database dentro a _phpmyadmin_ chiamato _bit_reparto_
 
