@@ -19,6 +19,15 @@ clear:betatesting
 
 ### Creare le squadriglie
 
-Accedere alla pagina index.html di solito presente all'indirizzo website.it/advanced-ppu/index.html
-verrete reindirizzati sulla pagina di login, effettuate il login con le credenziali create in precedenza.
- 
+Accedere alla pagina index.html di solito presente all'indirizzo: **http://website.it/advanced-ppu/index.html** verrete reindirizzati sulla pagina di login, effettuate il login con le credenziali create in precedenza.
+
+Andate nella sezione Extra e premete il bottone **Add** nella sezione Squadriglie.
+Inserite i dati relativi alle vostre suadriglie.
+
+###Creazione di un nuovo scout
+Accedere alla pagina index.html di solito presente all'indirizzo: **http://website.it/advanced-ppu/index.html** verrete reindirizzati sulla pagina di login, effettuate il login con le credenziali create in precedenza.
+
+Premete il bottone chiamato **Add** in cima alla tabella, verete reindirizzati nella pagina di creazione di un nuovo scout.
+
+Seguite i quattro step avendo cura di leggere gli eventuali messaggi di errore.
+
