@@ -14,7 +14,7 @@ user:admin
 
 pswd:72e285f425f62162ca5bbdaac207b2137b624a84
 
-clear:betatesting
+clear password:betatesting
 
 
 ### Creare le squadriglie
