@@ -27,3 +27,7 @@ Nasce da una brillante idea di _Nicola Corti_ successivamente ampliata e rivista
 * Aggiungere un commento ad uno scout 
 
 ...
+
+##Installazione e Configurazione iniziale
+
+Andate sulla pagina https://github.com/DangerBlack/advanced-ppu/wiki/Come-iniziare per l'installazione iniziale.
