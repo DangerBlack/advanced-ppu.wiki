@@ -1,7 +1,7 @@
 # Configurazione Iniziale
 
 ### Creazione database
-Per prima cosa creare una database dentro a phpmy admin chiamato _bit_reparto_
+Per prima cosa creare una database dentro a _phpmyadmin_ chiamato _bit_reparto_
 
 A questo punto importare nel dabase il file presente nella cartella database_sql_raw chiamato
 _bit_reparto_structure.sql_.
