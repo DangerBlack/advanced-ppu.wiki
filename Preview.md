@@ -1,5 +1,16 @@
 # Preview dell'applicazione web
 
+Sezioni della pagina
+*La Home
+*Il singolo Scout
+*Aggiungere un commento
+*Sentiero
+*Brevetto
+*Maestri di Specialità
+*Extra
+*Settings
+
+
 ### La Home
 
 ![Home](http://i.imgur.com/OxH6o9q.png)
