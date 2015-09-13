@@ -1,6 +1,7 @@
 # Preview dell'applicazione web
 
-Sezioni della pagina
+Sezioni della pagina:
+
 *La Home
 *Il singolo Scout
 *Aggiungere un commento
