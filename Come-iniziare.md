@@ -23,6 +23,46 @@ pswd:72e285f425f62162ca5bbdaac207b2137b624a84
 
 clear password:betatesting
 
+### Collegare db con php
+
+#####MySql
+Dopo aver creato nel database un utente che lo possa modifcare è necessario editare dentro a php/query.php in modo da aggiungere questo utente con il suo nome e la sua password negli appositi campi.
+
+```php
+function connect(){
+		$database = new medoo([
+				// required
+				'database_type' => 'mysql',
+				'database_name' => 'bit_reparto',//DB_NAME
+				'server' => 'localhost',
+				'username' => 'gest_rep',//DB_USERNAME
+				'password' => 'gest_rep',//PASSWORD
+				 
+				// optional
+				'port' => 3306,
+				//'charset' => 'utf8',
+				// driver_option for connection, read more from http://www.php.net/manual/en/pdo.setattribute.php
+				'option' => [
+				PDO::ATTR_CASE => PDO::CASE_NATURAL
+			]
+		]);
+		return $database;
+	}
+```
+#####Sqlite
+
+Nel caso si voglia invece usare sqlite bisognerà per prima cosa copiare il db sqlite dento all'archivio e poi editare il file php/query.php come segue:
+
+```php
+function connect(){
+		$database = new medoo([
+				// required
+				'database_type' => 'sqlite',
+				'database_file' => '../archive/test_appu.sqlite'
+		]);
+		return $database;
+	}
+```
 
 ### Creare le squadriglie
 
