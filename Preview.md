@@ -2,14 +2,14 @@
 
 Sezioni della pagina:
 
-*La Home
-*Il singolo Scout
-*Aggiungere un commento
-*Sentiero
-*Brevetto
-*Maestri di Specialità
-*Extra
-*Settings
+* La Home
+* Il singolo Scout
+* Aggiungere un commento
+* Sentiero
+* Brevetto
+* Maestri di Specialità
+* Extra
+* Settings
 
 
 ### La Home
@@ -60,9 +60,9 @@ Vi sono altre schermate che permettono di vedere quali specialità ha ogni ragaz
 
 Mostra una serie di features aggiuntive come:
 
-*esportare il calendario dei compleanni dei ragazzi
-*l'aggiunta di squadriglie
-*modifica di specialità e brevetti (not yet)
+* esportare il calendario dei compleanni dei ragazzi
+* l'aggiunta di squadriglie
+* modifica di specialità e brevetti (not yet)
 
 ### Settings
 
