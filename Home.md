@@ -26,8 +26,9 @@ Nasce da una brillante idea di _Nicola Corti_ successivamente ampliata e rivista
 * Aggiungere Impegni ad una Tappa 
 * Aggiungere un commento ad uno scout 
 
+Maggiori dettagli nella pagina di [Preview](https://github.com/DangerBlack/advanced-ppu/wiki/Preview).
 ...
 
 ##Installazione e Configurazione iniziale
 
-Andate sulla pagina https://github.com/DangerBlack/advanced-ppu/wiki/Come-iniziare per l'installazione iniziale.
+Andate sulla pagina [Come Iniziare](https://github.com/DangerBlack/advanced-ppu/wiki/Come-iniziare) per l'installazione iniziale.
