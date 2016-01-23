@@ -28,6 +28,10 @@ clear password:betatesting
 #####MySql
 Dopo aver creato nel database un utente che lo possa modifcare è necessario editare dentro a php/query.php in modo da aggiungere questo utente con il suo nome e la sua password negli appositi campi.
 
+l'utente di default del database sqlite presente su github è:
+user:admin
+password: admin
+
 ```php
 function connect(){
 		$database = new medoo([
