@@ -68,7 +68,7 @@ function connect(){
 	}
 ```
 
-### Importare i gli sql di tappe, specialità e brevetti
+### Importare gli sql di tappe, specialità e brevetti
 Dalla cartella *database_sql_raw* importare in MySql i file
 - brevetti_dati.sql
 - specialita.sql
