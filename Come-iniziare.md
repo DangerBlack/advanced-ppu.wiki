@@ -15,7 +15,7 @@ _bit_reparto_structure.sql_.
 
 Fatto questo sarà necessario importare nelle tabelle brevetti specialità e tappe i file presenti nella medesima cartella.
 
-BETA- Dentro al database bisognerà inserire l'utente di amministrazione: 
+BETA- Dentro al database bisognerà inserire l'utente di amministrazione (la password è **sha1** [http://www.sha1-online.com/](http://www.sha1-online.com/)): 
 
 user:admin
 
