@@ -68,6 +68,15 @@ function connect(){
 	}
 ```
 
+### Importare i gli sql di tappe, specialità e brevetti
+Dalla cartella *database_sql_raw* importare in MySql i file
+- brevetti_dati.sql
+- specialita.sql
+- tappe.sql
+
+Questa operazione non è necessaria in database sqlite
+
+
 ### Creare le squadriglie
 
 Accedere alla pagina index.html di solito presente all'indirizzo: **http://www.yourwebsite.it/advanced-ppu/index.html** verrete reindirizzati sulla pagina di login, effettuate il login con le credenziali create in precedenza.
